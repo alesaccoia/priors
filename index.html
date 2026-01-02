@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Priors - Exact Bayesian Inference</title>
+    <meta name="title" content="Priors - Exact Bayesian Inference" />
+    <meta name="description" content="A lightweight, web-based tool for Exact Bayesian Inference. Model uncertainty, define causal structures, and calculate mathematically precise consequences. Inspired by Judea Pearl." />
+    <meta name="keywords" content="Bayesian Network, Exact Inference, Causal Inference, Probability, Decision Modeling, Judea Pearl, Visualization, Education, Priors" />
+    <meta name="author" content="Alessandro Saccoia" />
+    <meta name="theme-color" content="#ffffff" />
+    
+    <!-- Robots & Canonical (SEO) -->
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://priors.cc/" />
+
+    <!-- Favicons (Place these in the root directory) -->
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://priors.cc/" />
+    <meta property="og:title" content="Priors - Exact Bayesian Inference" />
+    <meta property="og:description" content="Model uncertainty, define causal structures, and see mathematically precise consequences. A modern, privacy-focused tool for probabilistic thinking." />
+    <meta property="og:image" content="https://priors.cc/social-preview.png" />
+    <meta property="og:site_name" content="Priors" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://priors.cc/" />
+    <meta property="twitter:title" content="Priors - Exact Bayesian Inference" />
+    <meta property="twitter:description" content="Model uncertainty, define causal structures, and see mathematically precise consequences. A modern, privacy-focused tool for probabilistic thinking." />
+    <meta property="twitter:image" content="https://priors.cc/social-preview.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        overscroll-behavior: none;
+        background-color: #ffffff; /* Tufte white */
+        color: #111;
+      }
+      /* Custom scrollbar for panels */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #888; 
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555; 
+      }
+      
+      /* Serif for Tufte look */
+      .font-serif {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+      }
+      .font-sans {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      }
+
+      /* Hide spin buttons for input type number */
+      /* Chrome, Safari, Edge, Opera */
+      input::-webkit-outer-spin-button,
+      input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+      /* Firefox */
+      input[type=number] {
+        -moz-appearance: textfield;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.475.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

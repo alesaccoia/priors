@@ -1,0 +1,5 @@
+{
+  "name": "Priors",
+  "description": "A web-based Bayesian network modeler inspired by GeNIe. Create nodes, define probabilities, and perform inference for decision modeling.",
+  "requestFramePermissions": []
+}
